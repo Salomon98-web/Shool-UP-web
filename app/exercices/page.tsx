@@ -66,7 +66,7 @@ export default function page(){
                         <div className=" flex flex-col justify-center items-center relative top-14 gap-2">
                             <p className="text-white  text-2xl"><span className=" font-bold uppercase md:text-4xl">Exercices</span> </p>
                             <div className="flex flex-col justify-center items-center w-full">
-                                <p className=" text-lg text-white ">Cliquez sur votre niveau scolaire</p>               
+                                <p className=" text-lg text-white ">Cliquez sur votre niveau scolaire </p>               
                             </div>
                         </div>
                     </div>
