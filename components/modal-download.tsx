@@ -15,6 +15,7 @@ import { useState, useEffect } from "react";
 import Loader from "@/components/loading";
 import { Switch } from "./ui/switch";
 import { useToastCustom } from "@/components/ui/toast-custom";
+import Link from "next/link";
 
 interface Props {
     open:boolean
@@ -154,12 +155,18 @@ export default function modalDownload({open, onOpenChange, exerciceId}:Props){
                 <div className="my-2"></div>
                 <div className="max-full h-10 flex justify-center">
                     {loading ? (
-                    <div className="h-4 relative bottom-2.5">
-                        <Loader />
-                    </div>):(null)
-                }
+                        <div className="h-4 relative bottom-2.5">
+                            <Loader />
+                        </div>):(null)
+                    }
                 </div>
                 
+                <div className="flex justify-center">
+                    <Link href={`/options`} className="text-blue-800">
+                        <strong>Vous n’êtes pas encore abonné ? Cliquez ici</strong> 
+                    </Link>
+                </div>
+                <div className="my-2"></div>
                 <DrawerClose className={`font-semibold uppercase text-red-800`}>fermer</DrawerClose>
             </DrawerContent>
         </Drawer>

@@ -42,7 +42,7 @@ export default function Home() {
             </div>
             <div className=" relative top-40 flex flex-col md:flex-row gap-2 ">
               <Link 
-                href="/signup" 
+                href="/exercices" 
                 className=" flex justify-center items-center w-60 h-10  text-xl bg-white duration-300 hover:bg-blue-200 rounded-sm p-2 ">
                 Commencer
               </Link>

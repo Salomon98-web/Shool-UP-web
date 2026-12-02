@@ -13,8 +13,9 @@ export default async function Categorie(){
 
   return(
     <>
-      <Notifications token={token} role={role} />
+      
       <CheckSatusAccount token={token}/>
+      <Notifications token={token} role={role} />
     </>
     
   )
